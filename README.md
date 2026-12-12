@@ -17,16 +17,16 @@ While we've already established that performance class cars are more likely to b
 
 Evidence:
 
-![EconomyOnlyBarGraph](Assignment4Figures\EconomyOnlyBarGraph.png)
+![EconomyOnlyBarGraph](Assignment4Figures/EconomyOnlyBarGraph.png)
 Economy Only
 
-![LuxuryOnlyBarGraph](Assignment4Figures\LuxuryOnlyBarGraph.png)
+![LuxuryOnlyBarGraph](Assignment4Figures/LuxuryOnlyBarGraph.png)
 Luxury Only
 
-![PerformanceOnlyBarGraph](Assignment4Figures\PerformanceOnlyBarGraph.png)
+![PerformanceOnlyBarGraph](Assignment4Figures/PerformanceOnlyBarGraph.png)
 Performance Only
 
-![Sunburst](Assignment4Figures\Sunburst.png)
+![Sunburst](Assignment4Figures/Sunburst.png)
 Sunburst
 
 Limitations:
@@ -43,9 +43,9 @@ Although the 2015–2019 year range contains the majority of modded cars, it als
 
 Supporting Evidence:
 
-![CountBarGraph](Assignment4Figures\CountBarGraph.png)
+![CountBarGraph](Assignment4Figures/CountBarGraph.png)
 
-![PercentBarGraph](Assignment4Figures\PercentBarGraph.png)
+![PercentBarGraph](Assignment4Figures/PercentBarGraph.png)
 
 Limitations:
 This finding relates directly to an issue I identified in Assignment 2 regarding the sunburst diagram. Having a greater number of modified cars does not necessarily mean that a car belonging to that category is more likely to be modified. Interestingly, the 2015–2019 category is overrepresented among modified cars even after accounting for its greater sample size. The pre-2005 category technically has the highest modification rate, but with only three observations, I don't believe that this is particularly meaningful evidence, so more observations would need to be collected and a different sample collection method would likely fair far better for this question specifically, like two-stage cluster sampling.
@@ -61,17 +61,17 @@ VASA initially had the highest modification rate of all four locations. However 
 
 Evidence:
 
-![ClassByLocationFull](Assignment4Figures\ClassByLocationFull.png) Each location has 40 total cars, VASA quite clearly has the highest count of performance cars.
+![ClassByLocationFull](Assignment4Figures/ClassByLocationFull.png) Each location has 40 total cars, VASA quite clearly has the highest count of performance cars.
 
-![AldiOnlyMatrix](Assignment4Figures\AldiOnlyMatrix.png) Aldi's: 4/40 = 10% of cars modded 
+![AldiOnlyMatrix](Assignment4Figures/AldiOnlyMatrix.png) Aldi's: 4/40 = 10% of cars modded 
 
-![WalmartOnlyMatrix](Assignment4Figures\WalmartOnlyMatrix.png) Walmart: 6/40 = 15% of cars modded 
+![WalmartOnlyMatrix](Assignment4Figures/WalmartOnlyMatrix.png) Walmart: 6/40 = 15% of cars modded 
 
-![IECOnlyMatrix](Assignment4Figures\IECOnlyMatrix.png) IEC: 6/40 = 15% of cars modded 
+![IECOnlyMatrix](Assignment4Figures/IECOnlyMatrix.png) IEC: 6/40 = 15% of cars modded 
 
-![VASAOnlyMatrix](Assignment4Figures\VASAOnlyMatrix.png) VASA: 9/40 = 22.5% of cars modded 
+![VASAOnlyMatrix](Assignment4Figures/VASAOnlyMatrix.png) VASA: 9/40 = 22.5% of cars modded 
 
-![VASANoPerformanceOnlyMatrix](Assignment4Figures\VASANoPerformanceMatrix.png) When removing performance cars from VASA, 2/40 = 5% of cars modded
+![VASANoPerformanceOnlyMatrix](Assignment4Figures/VASANoPerformanceMatrix.png) When removing performance cars from VASA, 2/40 = 5% of cars modded
 
 Inpretations and Limitations:
 This question helps to answer a larger one of what matters more when it comes to the likelihood of a car being modded; year range or car class. These results seem to be pointing more towards the latter option. Taking away the performance vehicles at vasa drop the location's mod rate from the highest mod rate at 22.5% to the lowest mod rate at 5%, showing just how important the higher distribution of performance cars was to Vasa's mod rate. However because these observations span only across 2 different days, several other factors could've been at play, like work hours, weather, etc. Atleast within the dataset, car class seems to play a larger role than year range, despite the visualizations all showing a higher total count of modded cars in 15-19 than any other year. 
@@ -86,15 +86,15 @@ In Assignment 2, I added observation IDs, numerical representations of year rang
 
 Domain question changes:
 
-![InitialDomain](ComparisonImages\InitialDomainQuestion.png)
+![InitialDomain](ComparisonImages/InitialDomainQuestion.png)
 
-![FinalDomain](ComparisonImages\FinalDomainQuestions.png)
+![FinalDomain](ComparisonImages/FinalDomainQuestions.png)
 
 CSV changes:
 
 ![OldCSV](ComparisonImages/OldCSV.png) Old CSV
 
-![newCSV](ComparisonImages\NewCSV.png) New CSV
+![newCSV](ComparisonImages/NewCSV.png) New CSV
 
 ## Visualization Design
 
@@ -108,11 +108,11 @@ I also implemented the ability to select multiple car classes and locations simu
 
 Experimentation / evolution of  vis design philosophy:
 
-![Streamgraph](Assignment2\modStreamgraph.png)
+![Streamgraph](Assignment2/modStreamgraph.png)
 
-![AreaVis](Assignment2\ClassByLocVis.png)
+![AreaVis](Assignment2/ClassByLocVis.png)
 
-![AB Comp](Assignment2\MakeByTypeVis.png)
+![AB Comp](Assignment2/MakeByTypeVis.png)
 
 ## Evaluation / Feedback
 One of the more obvious, but in my opinion, most interesting thing I learned from Assignment 3 was that interactivity doesn't necessarily equal effectiveness. While the interactive visualization had a lower overall median completion time of 19.5 seconds compared to 25 seconds for the static visualization, Looking at the individual questions revealed that the usefulness of filtering was largely dependent on the nature of the question.
@@ -123,9 +123,9 @@ This influenced two major decisions in my final interface. First, instead of lim
 
 Old interactive vis to New:
 
-![OldInteractive](ComparisonImages\OldInteractive.png) Old interactive vis
+![OldInteractive](ComparisonImages/OldInteractive.png) Old interactive vis
 
-![NewInteractive](ComparisonImages\NewInteractive.png) New interactive vis
+![NewInteractive](ComparisonImages/NewInteractive.png) New interactive vis
 
 ## Findings 
 
