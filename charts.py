@@ -33,10 +33,25 @@ def make_charts(selected_classes, selected_locations, mode):
     matrix.update_layout(title='Modded rate by year and class', xaxis_type='category', yaxis_type='category')
 
     counts = data.groupby('Year_Range')['Is Modified'].agg(['sum', 'count']).reindex(years, fill_value=0)
-    bars = px.bar(x=years, y=counts['sum'].tolist(), text=counts['sum'].tolist(),
-                  labels={'x':'Estimated year range', 'y':'Modded cars'},
-                  title='Modded car counts by year')
+
+    if mode == 'Percent':
+        values = (counts['sum'] / counts['count']) * 100
+        values = values.round(1)
+        ylabel = 'Percentage of modded cars'
+    else:
+        values = counts['sum']
+        ylabel = 'Modded cars'
+
+    bars = px.bar(x=years, y=values, text=values,
+                labels={'x':'Estimated year range', 'y':ylabel},
+                title='Modded cars by year')
+
     bars.update_xaxes(type='category')
+
+    if mode == 'Percent':
+        bars.update_yaxes(range=[0, 100], ticksuffix='%')
+        bars.update_traces(texttemplate='%{y:.1f}%')
+
 
     composition = pd.crosstab(data['Location'], data['Class']).reindex(index=locations, columns=classes, fill_value=0)
     if mode == 'Percent':

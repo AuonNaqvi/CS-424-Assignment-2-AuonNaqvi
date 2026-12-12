@@ -9,7 +9,7 @@ app.layout = html.Div([
     dcc.Checklist(classes, classes, id='class-filter', inline=True),
     html.H4('Locations'),
     dcc.Checklist(locations, locations, id='location-filter', inline=True),
-    html.H4('Location chart display'),
+    html.H4('Bar chart display'),
     dcc.RadioItems(['Count', 'Percent'], 'Count', id='mode', inline=True),
     html.H3(id='summary'),
     html.Div([
